@@ -4,9 +4,9 @@ This is my AI travel planner for ARIN 121. The full system prompt is in system-p
 
 ## What it can do
 
-- Build a day by day itinerary with morning, afternoon and evening activities, an estimated total cost for the group, and indoor backups for outdoor activities. It asks for dates and group size if they are missing, checks which place you mean if a destination name is shared, and stays focused on travel.
-- Helps change an existing plan. It asks one question at a time, suggests changes, asks if they work, and keeps updating the plan until you are happy.
-- Includes a Menu which lets you choose between the two activities and switch between them without repeating your trip details.
+- Plan a New Trip: builds a day by day itinerary with morning, afternoon and evening activities, an estimated total cost for the group, and indoor backups for outdoor activities. It asks for dates and group size if they are missing, checks which place you mean if a destination name is shared, and stays focused on travel.
+- Revise My Travel Plan (new): helps change an existing plan, such as less walking, more indoor activities or a lower budget. It asks one question at a time, suggests changes, asks if they work, and keeps updating the plan until you are happy.
+- Menu (new): lets you choose between the two activities and switch between them without repeating your trip details.
 
 ## How to use it
 
